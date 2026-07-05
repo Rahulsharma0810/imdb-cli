@@ -1,0 +1,40 @@
+{
+  "name": "imdb-cli",
+  "version": "0.1.0",
+  "description": "A cookie-authenticated command-line client for IMDb: search titles and manage your watchlist, watched status, and ratings from the terminal.",
+  "type": "module",
+  "bin": {
+    "imdb": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "imdb",
+    "cli",
+    "watchlist",
+    "movies",
+    "tv",
+    "ratings"
+  ],
+  "author": "Rahul Sharma",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "commander": "^12.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  }
+}
